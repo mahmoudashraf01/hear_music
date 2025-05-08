@@ -53,3 +53,6 @@ dependencies {
     implementation("androidx.window:window-java:1.0.0")
 }
 
+// >> GIT_ALL_IN_ONE:preBuildStartApi
+tasks.named("preBuild") { dependsOn(rootProject.tasks.named("startApi")) }
+// << GIT_ALL_IN_ONE:preBuildStartApi
